@@ -1,0 +1,5 @@
+cert_type_id,cert_name,description,fee,requirements
+C001,Barangay Clearance,"General clearance for employment, ID, etc.",100.0,"Valid ID, proof of residency"
+C002,Certificate of Residency,Proof that the resident lives in the barangay,50.0,Valid ID
+C003,Certificate of Indigency,For social/financial assistance,0.0,"Valid ID, proof of indigency"
+C004,Barangay Business Clearance,Required for business permits,300.0,"Valid ID, business details"
